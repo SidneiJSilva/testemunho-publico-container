@@ -2,6 +2,7 @@ import { lazy } from "react";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import LoginRedirect from "./pages/LoginRedirect";
 import "./App.css";
+
 const TpApp = lazy(() => import("tpApp/App"));
 const LoginApp = lazy(() => import("loginApp/App"));
 
@@ -19,7 +20,7 @@ const LoginLayout = () => (
 
 const App = () => {
 	return (
-		<>
+		<div>
 			<BrowserRouter>
 				<Routes>
 					<Route path="/login/*" element={<LoginLayout />} />
@@ -27,7 +28,7 @@ const App = () => {
 					<Route path="*" element={<LoginRedirect />} />
 				</Routes>
 			</BrowserRouter>
-		</>
+		</div>
 	);
 };
 

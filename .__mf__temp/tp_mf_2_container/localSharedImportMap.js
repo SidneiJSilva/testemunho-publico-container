@@ -42,7 +42,7 @@
               }
             },
             shareConfig: {
-              singleton: true,
+              singleton: false,
               requiredVersion: "^19.1.1"
             }
           }
@@ -68,7 +68,7 @@
               }
             },
             shareConfig: {
-              singleton: true,
+              singleton: false,
               requiredVersion: "^19.1.1"
             }
           }
@@ -94,29 +94,13 @@
               }
             },
             shareConfig: {
-              singleton: true,
+              singleton: false,
               requiredVersion: "^7.8.1"
             }
           }
         
     }
       const usedRemotes = [
-                {
-                  entryGlobalName: "tpApp",
-                  name: "tpApp",
-                  type: "esm",
-                  entry: "http://localhost:5001/remoteEntry.js",
-                  shareScope: "default",
-                }
-          ,
-                {
-                  entryGlobalName: "loginApp",
-                  name: "loginApp",
-                  type: "esm",
-                  entry: "https://login-plum-chi.vercel.app/remoteEntry.js",
-                  shareScope: "default",
-                }
-          
       ]
       export {
         usedShared,
